@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Contact</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="css/bootstrap.min.css" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container py-5">
+    <h2 class="mb-4">Contact Me</h2>
+
+    <form id="contactForm">
+        <div class="mb-3">
+            <input type="text" id="name" name="from_name" class="form-control" placeholder="Your Name">
+            <small id="nameError" class="text-danger"></small>
+        </div>
+
+        <div class="mb-3">
+            <input type="email" id="email" name="reply_to" class="form-control" placeholder="Your Email">
+            <small id="emailError" class="text-danger"></small>
+        </div>
+
+        <div class="mb-3">
+            <input type="text" id="subject" name="subject" class="form-control" placeholder="Subject">
+            <small id="subjectError" class="text-danger"></small>
+        </div>
+
+        <div class="mb-3">
+            <textarea id="message" name="message" class="form-control" rows="5" placeholder="Message"></textarea>
+            <small id="messageError" class="text-danger"></small>
+        </div>
+
+        <button type="submit" class="btn btn-primary w-100">
+            Send Message
+        </button>
+    </form>
+</div>
+
+<!-- EmailJS -->
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script>
+(function(){
+    emailjs.init("cfzdYwhEcZ8xxkFA1"); // 🔴 replace
+})();
+</script>
+
+<script src="js/main.js"></script>
+</body>
+</html>
